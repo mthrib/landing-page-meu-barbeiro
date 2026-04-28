@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Login | Meu Barbeiro</title>
+
+<link rel="stylesheet" href="../styles/auth.css">
+</head>
+
+<body>
+
+<div class="auth-container">
+
+    <div class="auth-box">
+
+        <div class="auth-header">
+            <h1>Meu Barbeiro</h1>
+            <p>Entre na sua conta</p>
+        </div>
+
+        <form class="form active">
+
+            <h2>Entrar</h2>
+
+            <!-- EMAIL -->
+            <div class="input-group">
+                <input type="email" required placeholder=" ">
+                <label>Email</label>
+            </div>
+
+            <!-- SENHA -->
+            <div class="input-group">
+                <input type="password" id="loginSenha" required placeholder=" ">
+                <label>Senha</label>
+                <span class="toggle" onclick="toggleSenha('loginSenha')">👁️</span>
+            </div>
+
+            <button type="submit">Entrar</button>
+
+            <p class="switch">
+                Não tem conta?
+                <a href="registro.html">Criar conta</a>
+            </p>
+
+        </form>
+
+    </div>
+
+</div>
+
+<script>
+function toggleSenha(id) {
+    const input = document.getElementById(id);
+    input.type = input.type === "password" ? "text" : "password";
+}
+</script>
+
+</body>
+</html>
